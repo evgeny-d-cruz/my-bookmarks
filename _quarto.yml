@@ -1,0 +1,20 @@
+project:
+  type: website
+
+website:
+  description: "Collection of links to (mostly mathematical) online resources"
+  # site-url: https://your-website-url.example.com # you must change this appropriately for RSS feeds to work properly
+  title: "My Bookmarks"
+  navbar:
+    right:
+      - index.qmd
+      # - icon: github
+      #   href: https://github.com/
+format:
+  html:
+    theme:
+      - united
+      - brand
+
+
+

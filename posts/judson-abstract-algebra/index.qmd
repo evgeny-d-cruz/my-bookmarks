@@ -1,0 +1,9 @@
+---
+title: "[Abstract Algebra: Theory and Applications](https://judsonbooks.org/abstract-algebra-theory-and-applications/)"
+description: "Includes cryptography, coding theory, Sylow theory, lattices, Boolean algebras, and Galois theory"
+author: "Thomas W. Judson"
+date-modified: "2026-08-11"
+categories: [Abstract Algebra]
+---
+
+

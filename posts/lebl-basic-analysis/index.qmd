@@ -1,0 +1,9 @@
+---
+title: "[Basic Analysis: Introduction to Real Analysis](https://www.jirka.org/ra/)"
+description: "Free online textbook on undergraduate real analysis"
+author: "Jiří Lebl"
+date-modified: "2026-05-15"
+categories: [Real Analysis]
+---
+
+

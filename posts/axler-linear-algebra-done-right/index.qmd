@@ -1,0 +1,9 @@
+---
+title: "[Linear Algebra Done Right](https://linear.axler.net/)"
+description: "Includes vector spaces, eigenvalues and eigenvectors, inner product spaces, complex vector spaces, and multilinear algebra"
+author: "Sheldon Axler"
+date-modified: "2026-12-21"
+categories: [Linear Algebra]
+---
+
+
